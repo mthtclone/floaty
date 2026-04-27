@@ -1,0 +1,24 @@
+{
+    "name": "@mthtclone/floaty",
+    "version": "1.0.0",
+    "description": "A lightweight Web Component for rich link previews on hover.",
+    "type": "module",
+    "main": "src/preview-link.js",
+    "exports": {
+      ".": "./src/preview-link.js"
+    },
+    "files":[
+      "src",
+      "README.md",
+      "LICENSE"
+    ],
+    "keywords": [
+      "web-component",
+      "link-preview",
+      "popover",
+      "ui",
+      "tooltip"
+    ],
+    "author": "mthtclone",
+    "license": "MIT"
+}
